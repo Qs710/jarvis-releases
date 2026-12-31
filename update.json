@@ -1,10 +1,10 @@
 {
-  "version": "0.4.0",
-  "build": 6,
-  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.4.0.apk",
-  "sha256": "ca81521287a7fe9ce93666f660908acc9dba6dc5cb08a98ba956756c8298dcfd",
+  "version": "0.4.1",
+  "build": 7,
+  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.4.1.apk",
+  "sha256": "301daaf35cd1b5ec727eb81a20f8f0e67a5de4b3e042808b02d4f36a70c84d75",
   "notes": [
-    "ربط مباشر مع Google Drive"
+    "بحث العقود يلتزم بالمشروع المذكور، وترتيب النص"
   ],
   "force": false
 }
