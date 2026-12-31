@@ -1,10 +1,10 @@
 {
-  "version": "0.6.2",
-  "build": 12,
-  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.6.2.apk",
-  "sha256": "bb09ddb5e2e972a434f48ab2b4ab945aed044cfb83477095be14f57f7a190904",
+  "version": "0.6.3",
+  "build": 13,
+  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.6.3.apk",
+  "sha256": "9b790feb936370bb4fcf19eec44989775a79c27b8b539593e49100baffddf33f",
   "notes": [
-    "قياس أزمنة المايك على الشاشة"
+    "المايك: محرك التعرف يضل جاهز بين الطلبات"
   ],
   "force": false
 }
