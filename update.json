@@ -1,10 +1,10 @@
 {
-  "version": "0.6.0",
-  "build": 10,
-  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.6.0.apk",
-  "sha256": "83dc7bfd9ca64bc294072c6175dac3b0c3f1377b268b2ec07cb29a6ccbdad3ef",
+  "version": "0.6.1",
+  "build": 11,
+  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.6.1.apk",
+  "sha256": "33da28552bafad4f9cae2ab605ac828c035994b2a848c32f5ccf01cb7361e456",
   "notes": [
-    "أسرع: الأوامر على التلفون مباشرة، وبحث العقود بدون انتظار، والنموذج يضل جاهز"
+    "المايك: يفتح بدون تحميل النموذج معه، وبتنبيه لما يصير جاهز"
   ],
   "force": false
 }
