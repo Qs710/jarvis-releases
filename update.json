@@ -1,10 +1,10 @@
 {
-  "version": "0.5.1",
-  "build": 9,
-  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.5.1.apk",
-  "sha256": "71b76e05c381ad9b1bf5934be7fa52025c63bf9bc83df842d4cd2c67be7c26e3",
+  "version": "0.6.0",
+  "build": 10,
+  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.6.0.apk",
+  "sha256": "83dc7bfd9ca64bc294072c6175dac3b0c3f1377b268b2ec07cb29a6ccbdad3ef",
   "notes": [
-    "إصلاح: حماية الملاحظات، استهداف العقد الصح، وتأكيد المنبه والحفظ"
+    "أسرع: الأوامر على التلفون مباشرة، وبحث العقود بدون انتظار، والنموذج يضل جاهز"
   ],
   "force": false
 }
