@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "build": 2,
+  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.2.0.apk",
+  "sha256": "515932b455bad8f60040ad0ca9b069addbd305abee3eae2bfc586d2d4b7d5f08",
+  "notes": [
+    "واجهة جديدة",
+    "قائمة الإعدادات",
+    "تحديث تلقائي من داخل التطبيق"
+  ],
+  "force": false
+}
