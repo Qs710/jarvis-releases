@@ -1,10 +1,10 @@
 {
-  "version": "0.3.1",
-  "build": 4,
-  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.3.1.apk",
-  "sha256": "30a61d940c2303294c972c68cb2b6fcd14b795ee52b664af546784e1ce4d52fe",
+  "version": "0.3.2",
+  "build": 5,
+  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.3.2.apk",
+  "sha256": "be08b73ed506c6f967bcd71670474209894a715e7d27328eb0cbd23e67602071",
   "notes": [
-    "تشغيل وإطفاء فلاش التلفون"
+    "إصلاح التعرف على الكلام العربي"
   ],
   "force": false
 }
