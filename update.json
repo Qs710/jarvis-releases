@@ -1,13 +1,10 @@
 {
-  "version": "0.3.0",
-  "build": 3,
-  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.3.0.apk",
-  "sha256": "5b488e3fd8a4467988ee1954e9b5e8f25c6f7140eb87cef1998a25dd2fedfd36",
+  "version": "0.3.1",
+  "build": 4,
+  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.3.1.apk",
+  "sha256": "30a61d940c2303294c972c68cb2b6fcd14b795ee52b664af546784e1ce4d52fe",
   "notes": [
-    "ربط خزنة Obsidian والعقل الثانوي",
-    "ذاكرة وعادات جارفيس",
-    "أوامر وبحث بالعقود بدون إنترنت",
-    "مربع كتابة"
+    "تشغيل وإطفاء فلاش التلفون"
   ],
   "force": false
 }
