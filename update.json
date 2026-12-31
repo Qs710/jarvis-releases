@@ -1,10 +1,10 @@
 {
-  "version": "0.5.0",
-  "build": 8,
-  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.5.0.apk",
-  "sha256": "155a805ea42e5ccbd72251edb223f032820f9b0616d22456e1466bc8cb7bb967",
+  "version": "0.5.1",
+  "build": 9,
+  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.5.1.apk",
+  "sha256": "71b76e05c381ad9b1bf5934be7fa52025c63bf9bc83df842d4cd2c67be7c26e3",
   "notes": [
-    "نموذج محلي اختياري (Gemma) يفهم الأوامر الحرة بدون إنترنت"
+    "إصلاح: حماية الملاحظات، استهداف العقد الصح، وتأكيد المنبه والحفظ"
   ],
   "force": false
 }
