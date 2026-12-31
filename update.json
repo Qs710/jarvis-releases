@@ -1,10 +1,10 @@
 {
-  "version": "0.4.1",
-  "build": 7,
-  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.4.1.apk",
-  "sha256": "301daaf35cd1b5ec727eb81a20f8f0e67a5de4b3e042808b02d4f36a70c84d75",
+  "version": "0.5.0",
+  "build": 8,
+  "apkUrl": "https://raw.githubusercontent.com/Qs710/jarvis-releases/main/apk/jarvis-0.5.0.apk",
+  "sha256": "155a805ea42e5ccbd72251edb223f032820f9b0616d22456e1466bc8cb7bb967",
   "notes": [
-    "بحث العقود يلتزم بالمشروع المذكور، وترتيب النص"
+    "نموذج محلي اختياري (Gemma) يفهم الأوامر الحرة بدون إنترنت"
   ],
   "force": false
 }
